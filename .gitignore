@@ -10,6 +10,9 @@
 !.yarn/releases
 !.yarn/versions
 
+public/sw*
+public/swe-worker*
+
 # testing
 /coverage
 
